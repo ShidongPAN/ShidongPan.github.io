@@ -11,7 +11,7 @@ redirect_from:
 
 # About Me
 
-I work at the intersection of **privacy and security, software engineering, and AI Governance**. My research develops methods and tools that help developers implement privacy requirements and enable people to understand and control how their data is used, especially in agentic AI systems
+I work at the intersection of **Usable Privacy and Security, Software Engineering, and AI Governance**. My research develops methods and tools that help developers implement privacy requirements and enable people to understand and control how their data is used, especially in agentic AI systems
 
 Previously, I was a postdoctoral researcher at the Center for Data Science at New York University and Columbia Law School. I completed my Ph.D. at the Australian National University and CSIRO's Data61 (now CSIRO Technology).
 
@@ -21,12 +21,12 @@ Previously, I was a postdoctoral researcher at the Center for Data Science at Ne
 
 ## Research
 
-A central theme of my work is connecting **software practices, regulatory requirements, and user-facing privacy communication**. My research spans three closely related directions:
+A central theme of my work is connecting **software practices, regulatory requirements, and user-facing communication**. My research spans three closely related directions:
 
-- **Privacy Engineering.** Designing privacy notices, inventories, and controls that support developers' workflows and help users make informed decisions.
-- **Privacy Compliance and Measurement.** Examining whether privacy disclosures reflect software behaviour, and developing methods to identify gaps between requirements, commitments, and implementation.
-- **Security and Privacy for Agentic AI.** Investigating privacy risks, permission models, and security safeguards for AI agents, their tools, and AI-enabled software development.
-- **AI Governance and ESG.** Translating environmental, social, and governance (ESG) commitments into measurable requirements, operational controls, and auditable evidence for AI systems, supporting resource efficiency, responsible data use, and organisational accountability
+- **Privacy Engineering.** Designing tools and mechanisms that support privacy-related software development process and help users make informed decisions.
+- **AI Governance.** Translating social and governance AI commitments into measurable requirements, operational controls, and auditable evidence for agentic systems.
+- **Security and Privacy for Agentic AI.** Investigating security and privacy risks, permission models, and security safeguards for AI agents, their tools, and AI-enabled software development.
+
 
 [Explore my research →](https://shidongpan.github.io/research/)
 
@@ -51,6 +51,7 @@ A large-scale empirical assessment of online privacy policy generators for mobil
 
 ## Recent News
 
+- **Dec 2026:** Papers have been accepted by EMSE, IJHCI, and AAAI AISI. Thanks all the collaborators!
 - **Sep 2026:** I visited CodeWisdom Group, Fudan University. Thanks for the invitation Prof. Xin Peng!
 - **Sep 2026:** I visited City University of Hong Kong. Thanks for the invitation Prof. Guangdong Bai!
 - **Jul 2026:** Our SoK on the lifecycle of privacy documents was accepted at **NDSS 2027**. [Paper](https://arxiv.org/pdf/2608.12511)
