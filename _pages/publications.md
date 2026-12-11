@@ -18,8 +18,42 @@ table.imgtable, table.imgtable td{
 For a more complete list of publications, please refer to my <a href="https://scholar.google.com.au/citations?user=IPz6ilYAAAAJ&hl=en">Google Scholar</a> page.<br>
 \* denotes co-first authors, † denotes corresponding author/project lead.
 
+
 ## 2026
 <ul>
+
+  <li>
+     <b>Robust CAPTCHA Using Audio Illusions in the Era of Large Language Models: from Evaluation to Advances</b><br>
+      Ziqi Ding, Yunfeng Wan, Wei Song, Yi Liu, Gelei Deng, Nan Sun, Huadong Mo, Jingling Xue, <ins><b>Shidong Pan</b></ins>, Yuekang Li <br>
+      <em>The 41st Annual AAAI Conference on Artificial Intelligence (AAAI), AI on Social Impact </em> 
+  </li>
+  
+   <br>
+
+  <li>
+     <b>Contract Engines: How Contract Generators and Generative AI Reshape Online Contracts</b> <br>
+     Luka Nenadic, <ins><b>Shidong Pan</b></ins>, Kevin Davis, Stefan Bechtold <br>
+      <em>Online Workshop on the Computational Analysis of Law (OWLCA), Extended Abstract</em> 
+  </li>
+  
+   <br>
+
+  <li>
+     <b>LEGOUI: Designing with UI-DSL Bricks to Balance Transparency and Controllability</b><br>
+      Yinsi Zhou, Mingyue Yuan, Hongyue Xu, Jieshan Chen, Dong Wen, <ins><b>Shidong Pan</b></ins>, Xiwei Xu, Wenjie Zhang, Aaron Quigley, Zhenchang Xing, Gelareh Mohammadi <br>
+      <em> International Journal of Human–Computer Interaction (IJHCI) </em> 
+  </li>
+  
+   <br>
+
+  <li>
+     <b>LLMAID: Identifying AI Capabilities in Android Apps with LLMs</b><br>
+      Pei Liu, Terry Zhuo, Jiawei Deng, Thong James, <ins><b>Shidong Pan</b></ins>, Sherry Xu, Zhenchang Xing, Qinghua Lu, Xiaoning Du, Hongyu Zhang <br>
+      <em> Empirical Software Engineering (EMSE) </em> 
+  </li>
+  
+   <br>
+  
   <li>
      <b>SoK: From Generation to Consumption of Privacy Documents in Software Systems</b><br>
       <ins><b>Shidong Pan</b></ins>, Clark LaChance, Zhen Tao, Sepideh Ghanavati  <br>
@@ -30,20 +64,20 @@ For a more complete list of publications, please refer to my <a href="https://sc
 <li>
      <b>VPD-100K: Towards Generalizable and Fine-grained Visual Privacy Protection</b><br>
       Xiaobin Hu, Enpu zuo, Lanping Hu, Kaiwen Yang, Dianshu Liao, Tianyi Zhang, Bo Yin, Yinsi Zhou, <ins><b>Shidong Pan†</b></ins>, Xiaoyu Sun†. <br>
-      <em>International Conference on Machine Learning (ICML) </em> [<a href="https://arxiv.org/abs/2605.10229">Paper</a>]
+      <em>The 43rd  International Conference on Machine Learning (ICML) </em> [<a href="https://arxiv.org/abs/2605.10229">Paper</a>]
   </li>
   
    <br>
   <li>
      <b>From Procedures to Peril: Towards Risk Transparency in Data Privacy Communication</b><br>
       Nico Ebert, Simone Fischer-Hübner, Soheil Human, Agnieszka Kitkowska, Konrad Kollnig, Jelena Mitrovic, <ins><b>Shidong Pan</b></ins>, Thierry Schaltegger, Florian Schaub, Daniel Smullen, Lu Xian. <br>
-      <em>Telecommunications Policy. </em> (JCR Q1) [<a href="https://www.sciencedirect.com/science/article/pii/S0308596126000455?via%3Dihub">Paper</a>]
+      <em>Telecommunications Policy </em> (JCR Q1) [<a href="https://www.sciencedirect.com/science/article/pii/S0308596126000455?via%3Dihub">Paper</a>]
   </li>
    <br>
     <li>
      <b>Environmental, Social, and Governance (ESG) Reporting Lifecycle Management with Large Language Models and AI Agents</b><br>
       Thong Hoang, Mykhailo Klymenko, Xiwei Xu, <ins><b>Shidong Pan</b></ins>, Yi Ding, Xushuo Tang, Zhengyi Yang, Jieke Shi and David Lo <br>
-      <em>The International Conference on Software Architecture </em> <b> (ICSA) </b> Software Architecture in Practice. [<a href="https://arxiv.org/pdf/2603.10646">Paper</a>]
+      <em>The 23rd International Conference on Software Architecture </em> <b> (ICSA) </b> Software Architecture in Practice. [<a href="https://arxiv.org/pdf/2603.10646">Paper</a>]
   </li>
    <br>
     <li>
