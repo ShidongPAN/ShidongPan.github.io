@@ -11,9 +11,12 @@ author_profile: true
 
 ## <i class="fa fa-fw fa-copy"></i> Program Committee
 
+<strong>USENIX 2027</strong>. The 36th USENIX Security Symposium <br>
+<strong>USEC 2026</strong>, <strong>USEC 2027</strong>.  Usable Security and Privacy (USEC) 2027 <br>
 <strong>ICSE 2027</strong>. The 49th IEEE/ACM International Conference on Software Engineering <br>
 <strong>ASE 2025</strong>, <strong>ASE 2026</strong>. IEEE/ACM International Conference on Automated Software Engineering <br>
 <strong>WWW 2025</strong>. The ACM Web Conference 2025, Security Track <br>
+
 
 ## <i class="fa fa-fw fa-copy"></i> Conference Reviewer/sub-Reviewer
 
