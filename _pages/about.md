@@ -27,6 +27,7 @@ A central theme of my work is connecting **software practices, regulatory requir
 - **AI Governance.** Translating social and governance AI commitments into measurable requirements, operational controls, and auditable evidence for agentic systems.
 - **Security and Privacy for Agentic AI.** Investigating security and privacy risks, permission models, and security safeguards for AI agents, their tools, and AI-enabled software development.
 
+I also do research in Human-Computer Interaction, Green AI, AI4Education, Video Games, and broad Sociotechnical topics. 
 
 [Explore my research →](https://shidongpan.github.io/research/)
 
