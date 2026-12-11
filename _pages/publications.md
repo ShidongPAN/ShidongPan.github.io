@@ -33,7 +33,7 @@ For a more complete list of publications, please refer to my <a href="https://sc
   <li>
      <b>Contract Engines: How Contract Generators and Generative AI Reshape Online Contracts</b> <br>
      Luka Nenadic, <ins><b>Shidong Pan</b></ins>, Kevin Davis, Stefan Bechtold <br>
-      <em>Online Workshop on the Computational Analysis of Law (OWLCA), Extended Abstract</em> 
+      <em>Online Workshop on the Computational Analysis of Law (OWCAL), Extended Abstract</em> 
   </li>
   
    <br>
