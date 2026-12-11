@@ -18,7 +18,7 @@ table.imgtable, table.imgtable td{
 
 <ul>
 
-<li>Shandong University (Weihai), 2024S1, Software Engineering
+<li>Australian National University - Shandong University (Weihai), 2024S1, Software Engineering
 
 <ul>
   <li> Taught an intensive-mode (40 teaching hours) Software Engineering course for undergraduates </li>
