@@ -52,7 +52,8 @@ A large-scale empirical assessment of online privacy policy generators for mobil
 
 ## Recent News
 
-- **Dec 2026:** Papers have been accepted by EMSE, IJHCI, and AAAI AISI. Thanks all the collaborators!
+- **Dec 2026:** Two papers have been accepted by CHI'27. Thanks all the collaborators!
+- **Dec 2026:** Multiple papers have been accepted by EMSE, IJHCI, and AAAI AISI. Thanks all the collaborators!
 - **Sep 2026:** I visited CodeWisdom Group, Fudan University. Thanks for the invitation Prof. Xin Peng!
 - **Sep 2026:** I visited City University of Hong Kong. Thanks for the invitation Prof. Guangdong Bai!
 - **Jul 2026:** Our SoK on the lifecycle of privacy documents was accepted at **NDSS 2027**. [Paper](https://arxiv.org/pdf/2608.12511)
